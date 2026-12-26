@@ -10,5 +10,15 @@
       "destination": "/schnff",
       "permanent": false
     }
+  ],
+  "rewrites": [
+    {
+      "source": "/vocelenta",
+      "destination": "https://lernapp-77dptj.vercel.app/vocelenta"
+    },
+    {
+      "source": "/vocelenta/:pfad*",
+      "destination": "https://lernapp-77dptj.vercel.app/vocelenta/:pfad*"
+    }
   ]
 }
