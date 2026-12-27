@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /
 Sitemap: https://robertmiler.com/sitemap.xml
+Sitemap: https://robertmiler.com/vocelenta/sitemap.xml
 
 # AI Agent Discovery
 # llms.txt — maschinenlesbare Zusammenfassung für AI-Agents
