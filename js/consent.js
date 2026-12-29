@@ -58,6 +58,9 @@
       consent_accepted: accepted
     });
 
+    // Fuer Seiten, die auf die Entscheidung warten (kontakt-danke.html)
+    try { window.dispatchEvent(new CustomEvent('rm-consent', { detail: { accepted: accepted } })); } catch (e) {}
+
     hideBanner();
   }
 
